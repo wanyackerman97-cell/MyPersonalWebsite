@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Wanyy's Personal Website</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body id="top">
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav>
+            <h2 class="logo">Wany Personal Website🍫⋆. 𐙚 ̊ 🧸⋆˚࿔🍫.</h2>
+
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="biodata.html">Biodata</a></li>
+                <li><a href="experience.html">Experience</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="family.html">Family</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="others.html">Others</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Page Heading -->
+        <section class="page-heading">
+            <p class="welcome">VISUAL DIARY &amp; MEMORIES</p>
+            <h1>My Photo <span>Gallery</span></h1>
+            <p>A curated archive of my favourite people, campus chapters, late-night games, and culinary adventures.</p>
+        </section>
+
+        <!-- Filter Gallery Section -->
+        <section class="gallery-section">
+
+            <!-- Butang Kategori (Filter Buttons) -->
+            <div class="filter-buttons">
+                <button class="filter-btn active" onclick="filterGallery('all', this)">All Moments </button>
+                <button class="filter-btn" onclick="filterGallery('family-gal', this)">In Frames </button>
+                <button class="filter-btn" onclick="filterGallery('friends', this)">Cherished Circles </button>
+                <button class="filter-btn" onclick="filterGallery('campus', this)">Campus Life </button>
+                <button class="filter-btn" onclick="filterGallery('synscera', this)">Synscera Squad </button>
+                <button class="filter-btn" onclick="filterGallery('food', this)">On The Table </button>
+            </div>
+
+            <!-- Grid Gambar -->
+            <div class="photo-gallery-grid">
+
+                <!-- ========================================== -->
+                <!-- 1. IN FRAMES (6 GAMBAR)                    -->
+                <!-- ========================================== -->
+                <div class="gallery-item family-gal" onclick="openLightbox(this)">
+                    <img src="images/myselfwflower.jpeg" alt="Family Moment 1">
+                    <div class="gallery-overlay">
+                        <span class="cat-tag">In Frames</span>
+                        <h3>Someday, My Flowerboy🌸</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item family-gal" onclick="openLightbox(this)">
+                    <img src="images/familyrayakampung.jpeg" alt="Family Moment 2">
+                    <div class="gallery-overlay">
+                        <span class="cat-tag">In Frames</span>
+                        <h3>Celebrated Hari Raya Aidilfitri at Hometown</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item family-gal" onclick="openLightbox(this)">
+                    <img src="images/melovecat.jpeg" alt="Family Moment 3">
+                    <div class="gallery-overlay">
+                        <span class="cat-tag">In Frames</span>
+                        <h3>I LOVE CATS₍^. .^₎⟆</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item family-gal" onclick="openLightbox(this)">
+                    <img src="images/myparents.jpeg" alt="Family Moment 4">
+                    <div class="gallery-overlay">
+                        <span class="cat-tag">In Frames</span>
+                        <h3>My Biggest Supporter𓍢ִ໋🌷</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item family-gal" onclick="openLightbox(this)">
+                    <img src="images/meatwardah.jpeg" alt="Family Moment 5">
+                    <div class="gallery-overlay">
+                        <span class="cat-tag">In Frames</span>
+                        <h3>Wardah Event🍊</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item family-gal" onclick="openLightbox(this)">
+                    <img src="images/childme&aban.jpeg" alt="Family Moment 6">
+                    <div class="gallery-overlay">
+                        <span class="cat-tag">In Frames</span>
+                        <h3>My Sunshine Protector🌞</h3>
+                    </div>
+                </div>
+
+
+                <!-- ========================================== -->
+                <!-- 2. CHERISHED CIRCLES (6 GAMBAR)            -->
+                <!-- ========================================== -->
+                <div class="gallery-item friends" onclick="openLightbox(this)">
+                    <img src="images/darin.jpeg" alt="Friends 1">
+                    <div class="gallery-overlay">
+                        <span class="cat-tag">Cherished Circles</span>
+                        <h3>My Safe Person🫂❤️‍🩹</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item friends" onclick="openLightbox(this)">
+                    <img src="images/highschool.jpeg" alt="Friends 2">
+                    <div class="gallery-overlay">
+                        <span class="cat-tag">Cherished Circles</span>
+                        <h3>Unplanned Hangouts📸</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item friends" onclick="openLightbox(this)">
+                    <img src="images/izzahabby.jpeg" alt="Friends 3">
+                    <div class="gallery-overlay">
+                        <span class="cat-tag">Cherished Circles</span>
+                        <h3>Trio Since Childhood🐻🐼🐻‍❄️</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item friends" onclick="openLightbox(this)">
+                    <img src="images/YLIbuddy.jpeg" alt="Friends 4">
+                    <div class="gallery-overlay">
+                        <span class="cat-tag">Cherished Circles</span>
+                        <h3>Workplace Bond During Internship🤝</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item friends" onclick="openLightbox(this)">
+                    <img src="images/sisters.jpeg" alt="Friends 5">
+                    <div class="gallery-overlay">
+                        <span class="cat-tag">Cherished Circles</span>
+                        <h3>Sisters But Not Related💌💓</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item friends" onclick="openLightbox(this)">
+                    <img src="images/highschool2.jpeg" alt="Friends 6">
+                    <div class="gallery-overlay">
+                        <span class="cat-tag">Cherished Circles</span>
+                        <h3>Trio SPBT in Highschool📚</h3>
+                    </div>
+                </div>
+
+
+                <!-- ========================================== -->
+                <!-- 3. CAMPUS LIFE (15 GAMBAR)                 -->
+                <!-- ========================================== -->
+                <div class="gallery-item campus" onclick="openLightbox(this)">
+                    <img src="images/rinray.jpeg" alt="Campus 1">
+                    <div class="gallery-overlay">
+                        <span class="cat-tag">Campus Life</span>
+                        <h3>Trio Jawatankuasa Sukan Pelajar (JSP)👟🎧</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item campus" onclick="openLightbox(this)">
+                    <img src="images/girlsclassmate.jpeg" alt="Campus 2">
+                    <div class="gallery-overlay">
+                        <span class="cat-tag">Campus Life</span>
+                        <h3>Girls Gurls Classmateﾒ૦ﾒ૦💋</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item campus" onclick="openLightbox(this)">
+                    <img src="images/nisadayanbubble.jpeg" alt="Campus 3">
+                    <div class="gallery-overlay">
+                        <span class="cat-tag">Campus Life</span>
+                        <h3>My Fav Trio🦋⃟💗</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item campus" onclick="openLightbox(this)">
+                    <img src="images/townhall.jpeg" alt="Campus 4">
+                    <div class="gallery-overlay">
+                        <span class="cat-tag">Campus Life</span>
+                        <h3>Townhall 2026 (Dean List Program)🎓</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item campus" onclick="openLightbox(this)">
+                    <img src="images/nisadayan2.jpeg" alt="Campus 5">
+                    <div class="gallery-overlay">
+                        <span class="cat-tag">Campus Life</span>
+                        <h3>🙊🙈🙉</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item campus" onclick="openLightbox(this)">
+                    <img src="images/girlsdayoutmelaka.jpeg" alt="Campus 6">
+                    <div class="gallery-overlay">
+                        <span class="cat-tag">Campus Life</span>
+                        <h3>Malacca Outing🏖️🍽️</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item campus" onclick="openLightbox(this)">
+                    <img src="images/lovelyrumet.jpeg" alt="Campus 7">
+                    <div class="gallery-overlay">
+                        <span class="cat-tag">Campus Life</span>
+                        <h3>Best Roommate Ever🌷͙֒✧🩷˚.🎀⋆</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item campus" onclick="openLightbox(this)">
+                    <img src="images/grupasg.jpeg" alt="Campus 8">
+                    <div class="gallery-overlay">
+                        <span class="cat-tag">Campus Life</span>
+                        <h3>The Best Group Assignments☝️🤓</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item campus" onclick="openLightbox(this)">
+                    <img src="images/dedek.jpeg" alt="Campus 9">
+                    <div class="gallery-overlay">
+                        <span class="cat-tag">Campus Life</span>
+                        <h3>Dedek(❀ˆᴗˆ)(•́ᴗ•̀✿)</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item campus" onclick="openLightbox(this)">
+                    <img src="images/mandisungai.jpeg" alt="Campus 10">
+                    <div class="gallery-overlay">
+                        <span class="cat-tag">Campus Life</span>
+                        <h3>River Therapy𓆝 𓆟 𓆞 𓆝 𓆟</h3>
+                    </div>
+                </div>
+
+               <div class="gallery-item campus" onclick="openLightbox(this)">
+                    <img src="images/classmates5D.jpeg" alt="Campus 10">
+                    <div class="gallery-overlay">
+                        <span class="cat-tag">Campus Life</span>
+                        <h3>JSI1105D📚💻✍🏼📓</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item campus" onclick="openLightbox(this)">
+                    <img src="images/ray.jpeg" alt="Campus 12">
+                    <div class="gallery-overlay">
+                        <span class="cat-tag">Campus Life</span>
+                        <h3>Comfort Buddyִֶָ𓂃 ࣪˖ ִֶָ🐇་༘࿐</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item campus" onclick="openLightbox(this)">
+                    <img src="images/nisadayan3.jpeg" alt="Campus 13">
+                    <div class="gallery-overlay">
+                        <span class="cat-tag">Campus Life</span>
+                        <h3>𝐒𝐭✰𝐫𝐠𝐢𝐫𝐥 ✈︎ *:･</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item campus" onclick="openLightbox(this)">
+                    <img src="images/rinray2.jpeg" alt="Campus 14">
+                    <div class="gallery-overlay">
+                        <span class="cat-tag">Campus Life</span>
+                        <h3>AGM JSP🎧🐰🫧🐚</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item campus" onclick="openLightbox(this)">
+                    <img src="images/nisadayan4.jpeg" alt="Campus 15">
+                    <div class="gallery-overlay">
+                        <span class="cat-tag">Campus Life</span>
+                        <h3>🎀👧👧👧🎀</h3>
+                    </div>
+                </div>
+
+
+                <!-- ========================================== -->
+                <!-- 4. SYNSCERA SQUAD / ML TEAM (12 GAMBAR)    -->
+                <!-- ========================================== -->
+                <div class="gallery-item synscera" onclick="openLightbox(this)">
+                    <img src="images/synsceramembers(1).jpeg" alt="Synscera 1">
+                    <div class="gallery-overlay">
+                        <span class="cat-tag">Synscera Squad</span>
+                        <h3>First Members of Synscera🎮</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item synscera" onclick="openLightbox(this)">
+                    <img src="images/medalsukol.jpeg" alt="Synscera 2">
+                    <div class="gallery-overlay">
+                        <span class="cat-tag">Synscera Squad</span>
+                        <h3>Kejohanan Sukan Antara Kolej (SUKOL)🥇</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item synscera" onclick="openLightbox(this)">
+                    <img src="images/synsceramembers2.jpeg" alt="Synscera 3">
+                    <div class="gallery-overlay">
+                        <span class="cat-tag">Synscera Squad</span>
+                        <h3>SUPER UiTM⭐✨🏆</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item synscera" onclick="openLightbox(this)">
+                    <img src="images/medalsuper.jpeg" alt="Synscera 4">
+                    <div class="gallery-overlay">
+                        <span class="cat-tag">Synscera Squad</span>
+                        <h3>\( ﾟヮﾟ)/🏆🎯</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item synscera" onclick="openLightbox(this)">
+                    <img src="images/synsceramembers3.jpeg" alt="Synscera 6">
+                    <div class="gallery-overlay">
+                        <span class="cat-tag">Synscera Squad</span>
+                        <h3>ദ്ദി(˵ •̀ ᴗ - ˵ ) ✧</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item synscera" onclick="openLightbox(this)">
+                    <img src="images/latenightpractice.jpeg" alt="Synscera 7">
+                    <div class="gallery-overlay">
+                        <span class="cat-tag">Synscera Squad</span>
+                        <h3>Late Night Practicesᕙ( •̀ ᗜ •́ )ᕗ</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item synscera" onclick="openLightbox(this)">
+                    <img src="images/kerusiml.jpeg" alt="Synscera 9">
+                    <div class="gallery-overlay">
+                        <span class="cat-tag">Synscera Squad</span>
+                        <h3>Feeling ProPlayer(╥ ᴗ ╥)</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item synscera" onclick="openLightbox(this)">
+                    <img src="images/resultml.jpeg" alt="Synscera 10">
+                    <div class="gallery-overlay">
+                        <span class="cat-tag">Synscera Squad</span>
+                        <h3>Scrimmage Session( ˶°ㅁ°) !!</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item synscera" onclick="openLightbox(this)">
+                    <img src="images/prizeml500.jpeg" alt="Synscera 11">
+                    <div class="gallery-overlay">
+                        <span class="cat-tag">Synscera Squad</span>
+                        <h3>🤑🤑🤑🤑🤑</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item synscera" onclick="openLightbox(this)">
+                    <img src="images/synsceramembers4.jpeg" alt="Synscera 12">
+                    <div class="gallery-overlay">
+                        <span class="cat-tag">Synscera Squad</span>
+                        <h3>More Than Just A Game(˵ ¬ᴗ¬˵)</h3>
+                    </div>
+                   </div>
+
+                <div class="gallery-item synscera" onclick="openLightbox(this)">
+                    <img src="images/bajuml.jpeg" alt="Synscera 12">
+                    <div class="gallery-overlay">
+                        <span class="cat-tag">Synscera Squad</span>
+                        <h3>First Design Jersey Synscera Official!!</h3>
+                    </div>
+                </div>
+
+               <div class="gallery-item synscera" onclick="openLightbox(this)">
+                    <img src="images/suproml.jpeg" alt="Synscera 12">
+                    <div class="gallery-overlay">
+                        <span class="cat-tag">Synscera Squad</span>
+                        <h3>Kejohanan Sukan Antara Program><</h3>
+                    </div>
+                </div>
+
+                <!-- ========================================== -->
+                <!-- 5. ON THE TABLE (9 GAMBAR)                 -->
+                <!-- ========================================== -->
+                <div class="gallery-item food" onclick="openLightbox(this)">
+                    <img src="images/sukiya.jpeg" alt="Food Travel 1">
+                    <div class="gallery-overlay">
+                        <span class="cat-tag">On The Table</span>
+                        <h3>First Sukiya with Nisa Dayan🍽️</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item food" onclick="openLightbox(this)">
+                    <img src="images/cafehunting.jpeg" alt="Food Travel 2">
+                    <div class="gallery-overlay">
+                        <span class="cat-tag">On The Table</span>
+                        <h3>Cafe Aesthetics☕︎</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item food" onclick="openLightbox(this)">
+                    <img src="images/cafehunting2.jpeg" alt="Food Travel 3">
+                    <div class="gallery-overlay">
+                        <span class="cat-tag">On The Table</span>
+                        <h3>Cafe Hunting KL(˶˃⤙˂˶)</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item food" onclick="openLightbox(this)">
+                    <img src="images/foodfestival.jpeg" alt="Food Travel 4">
+                    <div class="gallery-overlay">
+                        <span class="cat-tag">On The Table</span>
+                        <h3>Food Festival Hunting⸜(｡˃ ᵕ ˂ )⸝♡</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item food" onclick="openLightbox(this)">
+                    <img src="images/cafehunting3.jpeg" alt="Food Travel 5">
+                    <div class="gallery-overlay">
+                        <span class="cat-tag">On The Table</span>
+                        <h3>Weekend Drinks Hunt🤤</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item food" onclick="openLightbox(this)">
+                    <img src="images/ayamgunting.jpeg" alt="Food Travel 6">
+                    <div class="gallery-overlay">
+                        <span class="cat-tag">On The Table</span>
+                        <h3>Comfort Food🤩</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item food" onclick="openLightbox(this)">
+                    <img src="images/steamboat.jpeg" alt="Food Travel 7">
+                    <div class="gallery-overlay">
+                        <span class="cat-tag">On The Table</span>
+                        <h3>Hidden Gem Found💖💗</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item food" onclick="openLightbox(this)">
+                    <img src="images/cafehunting4.jpeg" alt="Food Travel 8">
+                    <div class="gallery-overlay">
+                        <span class="cat-tag">On The Table</span>
+                        <h3>Cafe Hunting Again?!&gt;&lt;</h3>
+                    </div>
+                </div>
+
+                <div class="gallery-item food" onclick="openLightbox(this)">
+                    <img src="images/sushi.jpeg" alt="Food Travel 9">
+                    <div class="gallery-overlay">
+                        <span class="cat-tag">On The Table</span>
+                        <h3>I LOVE SUSHII🍣🥢</h3>
+                    </div>
+                </div>
+
+            </div> <!-- Penutup .photo-gallery-grid yang tertinggal tadi -->
+
+            <div style="margin-top: 40px; text-align: center; clear: both;">
+                <a href="#top" class="btn">Back to Top ↑</a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Lightbox Modal (Klik gambar untuk besarkan skrin penuh) -->
+    <div id="lightboxModal" class="lightbox" onclick="closeLightbox()">
+        <span class="close-lightbox">&times;</span>
+        <img class="lightbox-content" id="lightboxImg" alt="Enlarged Photo">
+        <p id="lightboxCaption"></p>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="social-links">
+            <a href="https://www.instagram.com/_.imwny" target="_blank" class="social-btn">
+                <img src="https://cdn-icons-png.flaticon.com/512/174/174855.png" alt="Instagram Icon"> @_.imwny
+            </a>
+            <a href="https://www.tiktok.com/@wny.com" target="_blank" class="social-btn">
+                <img src="https://cdn-icons-png.flaticon.com/512/3046/3046121.png" alt="TikTok Icon"> @wny.com
+            </a>
+        </div>
+        <p>© 2026 Nurul Syazwani (Wany). All Rights Reserved.</p>
+        <p>Created: November 2026 | Last Updated: 1 December 2026 | IMD 318 Project</p>
+    </footer>
+
+    <!-- JavaScript untuk Filter Kategori & Lightbox -->
+    <script>
+        function filterGallery(category, btn) {
+            const buttons = document.querySelectorAll('.filter-btn');
+            buttons.forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+
+            const items = document.querySelectorAll('.gallery-item');
+            items.forEach(item => {
+                if (category === 'all' || item.classList.contains(category)) {
+                    item.style.display = 'block';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        }
+
+        function openLightbox(element) {
+            const imgSrc = element.querySelector('img').src;
+            const titleEl = element.querySelector('h3');
+            const descEl = element.querySelector('p');
+            
+            const title = titleEl ? titleEl.innerText : '';
+            const desc = descEl ? " — " + descEl.innerText : '';
+
+            document.getElementById('lightboxImg').src = imgSrc;
+            document.getElementById('lightboxCaption').innerText = title + desc;
+            document.getElementById('lightboxModal').style.display = 'flex';
+        }
+
+        function closeLightbox() {
+            document.getElementById('lightboxModal').style.display = 'none';
+        }
+    </script>
+
+</body>
+</html>
